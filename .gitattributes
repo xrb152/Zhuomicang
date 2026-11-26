@@ -1,0 +1,21 @@
+# Unity 序列化文件禁止换行符转换，避免 CRLF/LF 互转导致整文件 diff
+*.unity    -text
+*.prefab   -text
+*.asset    -text
+*.meta     -text
+*.mat      -text
+*.controller -text
+*.anim     -text
+*.physicMaterial -text
+*.shader   -text
+*.cginc    -text
+*.dll      binary
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.ttf      binary
+*.otf      binary
+*.wav      binary
+*.mp3      binary
+*.wasm     binary
+*.data     binary
